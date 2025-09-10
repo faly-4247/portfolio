@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Portfolio - Falimanana RABESON</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript"  src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+       (function(){
+          emailjs.init({
+            publicKey: "6DmCRyocODw8BiFWD",
+          });
+       })();
+    </script>
+</head>
+<body>
+    <!-- Navigation -->
+    <div class="nav-toggle" id="navToggle">
+        <i class="fas fa-bars"></i>
+    </div>
+    <div class="nav-container" id="navContainer">
+        <div class="profile-image">
+            <img src="sary/faly.jpg" alt="Falimanana RABESON">
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active"><i class="fas fa-home"></i> Accueil</a></li>
+            <li><a href="#about"><i class="fas fa-user"></i> À propos</a></li>
+            <li><a href="#education"><i class="fas fa-graduation-cap"></i> Éducation</a></li>
+            <li><a href="#profession"><i class="fas fa-briefcase"></i> Profession</a></li>
+            <li><a href="#gallery"><i class="fas fa-images"></i> Photos</a></li>
+            <li><a href="#hobbies"><i class="fas fa-heart"></i> Loisirs</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Header Section -->
+    <header class="header" id="home">
+        <div class="carousel-container" id="headerCarousel">
+            <div class="carousel-slide active" style="background-image: url('sary/pc.jpg')"></div>
+            <div class="carousel-slide" style="background-image: url('sary/proxy-image.jfif')"></div>
+        </div>
+        <div class="header-overlay">
+            <div class="header-content">
+                <h1>Online Portfolio "Faly"</h1>
+                <p>Bienvenue dans mon univers créatif du développement web</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="section section-light" id="about">
+        <div class="container">
+            <h2 class="section-title animated-element">À Propos de Moi</h2>
+            <div class="about-content">
+                <div class="about-text animated-element">
+                    <p>Je m'appelle Falimanana RABESON💻. Je suis un développeur web dévoué avec une passion pour l'innovation et la résolution de problèmes complexes. 🐾 Avec plusieurs années d'expérience dans le développement de solutions web, je suis toujours à la recherche de nouveaux défis pour améliorer mes compétences et contribuer à des projets ambitieux.</p>
+                    <a href="sary/CURRICULUM  VITÆ.pdf" class="btn" download>Download CV</a>
+
+                    <div class="skills-container">
+                        <h3 style="margin-bottom: 25px; color: var(--navy);">Mes compétences</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <h4>
+                                    <!-- Suite du HTML pour la section Compétences -->
+                                <h4>HTML</h4>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <h4>CSS</h4>
+                                <span>80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="80"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <h4>JavaScript</h4>
+                                <span>42%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress" data-width="42"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section section-gradient" id="education">
+        <div class="container">
+            <h2 class="section-title animated-element">Éducation</h2>
+            <div class="education-timeline">
+                <div class="timeline-item animated-element">
+                    <div class="timeline-item-content">
+                        <span class="timeline-date">2024</span>
+                        <h3>Passerelles numériques madagascar</h3>
+                        <p>Apprentissage de la programmation</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+                <div class="timeline-item animated-element">
+                    <div class="timeline-item-content">
+                        <span class="timeline-date">2024/2025</span>
+                        <h3>Université informatique UPA</h3>
+                        <p>Formation en informatique</p>
+                    </div>
+                    <div class="timeline-dot"></div>
+                </div>
+            </div>
+            <div class="education-images">
+                <div class="education-image animated-element">
+                    <img src="sary/sar1.jpg" alt="Éducation image 1">
+                </div>
+                <div class="education-image animated-element">
+                    <img src="sary/sary.jpg" alt="Éducation image 2">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profession Section -->
+    <section class="section section-light" id="profession">
+        <div class="container">
+            <h2 class="section-title animated-element">Profession</h2>
+            <div class="services-container">
+                <div class="service-card animated-element">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Web Développement</h3>
+                    <p>Faites confiance à mon expertise pour transformer vos <br>idées en solutions numériques adaptées à vos besoins.</p>
+                </div>
+                <div class="service-card animated-element">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>Développeur Application</h3>
+                    <p>Transformez vos idées en expériences visuelles captivantes<br> avec notre design d'applications, conçu pour fidéliser vos utilisateurs.</p>
+                </div>
+            </div>
+            <div class="projects-container">
+                <h3 style="text-align: center; margin-bottom: 30px; color: var(--navy);">Expérience</h3>
+                <div class="project-tabs">
+                    <div class="project-tab active" data-tab="group">Projets de groupe</div>
+                    <div class="project-tab" data-tab="personal">Projets personnels</div>
+                </div>
+                <div class="project-content active" id="group-projects">
+                    <div class="project-item animated-element">
+                        <div class="project-image">
+                            <img src="sary/Logo Guerreros.png" alt="Projet Guerreros Madagascar">
+                        </div>
+                        <div class="project-info">
+                            <h3>Guerreros Madagascar</h3>
+                            <p>J'ai déjà effectué une site web de l'association <br> Guerreros Madagascar</p>
+                        </div>
+                    </div>
+                    <div class="project-item animated-element">
+                        <div class="project-image1">
+                            <img src="sary/proxy-image.jfif" alt="Défi semestriel">
+                        </div>
+                        <div class="project-info">
+                            <h3>Site Web Semestriel</h3>
+                            <p>Une Exemple de site web pour le défi du semestrielle</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-content" id="personal-projects">
+                    <div class="project-item animated-element">
+                        <div class="project-image1">
+                            <img src="sary/portfolio.png" alt="Portfolio personnel">
+                        </div>
+                        <div class="project-info">
+                            <h3>Portfolio Personnel</h3>
+                            <p>J'ai déjà créé une Portfolio, et l'initiation<br> de langage de balisage et programmation :<br> HTML, CSS, JavaScript et<br> autres technologies web.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section section-dark" id="gallery">
+        <div class="container">
+            <h2 class="section-title animated-element">Photos</h2>
+            <div class="gallery-container">
+                <div class="gallery-item animated-element">
+                    <img src="sary/FB_IMG_17346913987082292.jpg" alt="Photo 1">
+                </div>
+                <div class="gallery-item animated-element">
+                    <img src="sary/1.jpg" alt="Photo 2">
+                </div>
+                <div class="gallery-item animated-element">
+                    <img src="sary/2.jpg" alt="Photo 3">
+                </div>
+                <div class="gallery-item animated-element">
+                    <img src="sary/FB_IMG_17388344355734756.jpg" alt="Photo 4">
+                </div>
+            </div>
+        </div>
+        <!-- Lightbox -->
+        <div class="lightbox" id="lightbox">
+            <img src="" alt="Lightbox Image" class="lightbox-image">
+            <div class="lightbox-close">&times;</div>
+        </div>
+    </section>
+
+    <!-- Hobbies Section -->
+    <section class="section section-light" id="hobbies">
+        <div class="container">
+            <h2 class="section-title animated-element">Loisirs</h2>
+            <div class="hobbies-container">
+                <div class="hobby-card animated-element">
+                    <div class="hobby-image">
+                        <img src="sary/football.jpg" alt="Football">
+                    </div>
+                    <div class="hobby-info">
+                        <h3>Football</h3>
+                        <p>Quand j'étais à l'âge de 10 ans, <br> je suis très intéressé de jouer au <br> FootBall avec mes amis, jusqu'à maintenant, <br>j'aime bien jouer au football.</p>
+                    </div>
+                </div>
+                <div class="hobby-card animated-element">
+                    <div class="hobby-image">
+                        <img src="sary/spectacle.png" alt="Spectacle">
+                    </div>
+                    <div class="hobby-info">
+                        <h3>Spectacle</h3>
+                        <p>Je suis passionné par le chant rock et chanter<br> des morceaux comme ceux de Le mage 4 serait <br>une excellente opportunité pour développer mes <br>compétences vocales.</p>
+                    </div>
+                </div>
+                <div class="hobby-card animated-element">
+                    <div class="hobby-image">
+                        <img src="sary/volley ball.webp" alt="Volleyball">
+                    </div>
+                    <div class="hobby-info">
+                        <h3>Volleyball</h3>
+                        <p>Je suis motivé et capable de jouer au volleyball,<br> et je suis impatient de mettre en pratique <br> mes compétences sur le terrain.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-gradient" id="contact">
+        <div class="container">
+            <h2 class="section-title animated-element">Contact</h2>
+            <div class="contact-container">
+                <div class="contact-info animated-element">
+                    <h3>N'hesitez vous de me contacter ou envoyer message:</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Email</h4>
+                            <p><a href="https://accounts.google.com/v3/signin/identifier?service=mail&continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&flowName=GlifWebSignIn&flowEntry=AccountChooser&ec=asw-gmail-globalnav-signin&ddm=1">rabesonfalimananajulia@gmail.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>Téléphone</h4>
+                            <p><a href="tel:+261389685651">+2613389685651</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <div class="contact-text">
+                            <h4>LinkedIn</h4>
+                            <p><a href="https://linkedin.com/" target="_blank">Falimanana RABESON</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form animated-element">
+                    <form id="contactForm">
+                        <div class="input-group">
+                            <label for="name">Nom</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="email">Adresse Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="subject">Objet</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Envoyer Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="social-links">
+                <a href="https://www.facebook.com/profile.php?id=100094537781315" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="https://github.com/login" class="social-link"><i class="fab fa-github"></i></a>
+            </div>
+            <p>© 2025 Falimanana RABESON - Tous droits réservés</p>
+            <p class="copyright">Créé avec passion ❤️ "Faly" ❤️</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+        // Navigation Toggle
+        const navToggle = document.getElementById('navToggle');
+        const navContainer = document.getElementById('navContainer');
+        const navLinks = document.querySelectorAll('.nav-links a');
+
+        navToggle.addEventListener('click', () => {
+            navContainer.classList.toggle('active');
+            navToggle.innerHTML = navContainer.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+
+        // Smooth scrolling for navigation links
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop,
+                    behavior: 'smooth'
+                });
+                
+                // Set active link
+                navLinks.forEach(item => item.classList.remove('active'));
+                this.classList.add('active');
+                
+                // Close navigation on mobile
+                if (window.innerWidth < 992) {
+                    navContainer.classList.remove('active');
+                    navToggle.innerHTML = '<i class="fas fa-bars"></i>';
+                }
+            });
+        });
+
+        // Scroll Animation
+        const animatedElements = document.querySelectorAll('.animated-element');
+        
+        function checkScroll() {
+            const triggerBottom = window.innerHeight * 0.8;
+            
+            animatedElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                
+                if (elementTop < triggerBottom) {
+                    element.classList.add('visible');
+                }
+            });
+        }
+        
+        window.addEventListener('scroll', checkScroll);
+        window.addEventListener('load', checkScroll);
+        
+        // Skill Bar Animation
+        const skillBars = document.querySelectorAll('.skill-progress');
+        
+        function animateSkillBars() {
+            skillBars.forEach(bar => {
+                const width = bar.getAttribute('data-width');
+                bar.style.width = `${width}%`;
+            });
+        }
+        
+        window.addEventListener('load', animateSkillBars);
+        
+        // Project Tabs
+        const projectTabs = document.querySelectorAll('.project-tab');
+        const projectContents = document.querySelectorAll('.project-content');
+        
+        projectTabs.forEach(tab => {
+            tab.addEventListener('click', () => {
+                const tabId = tab.getAttribute('data-tab');
+                
+                projectTabs.forEach(item => item.classList.remove('active'));
+                tab.classList.add('active');
+                
+                projectContents.forEach(content => content.classList.remove('active'));
+                document.getElementById(`${tabId}-projects`).classList.add('active');
+            });
+        });
+        
+        // Image Carousel
+        const carousel = document.getElementById('headerCarousel');
+        const slides = carousel.querySelectorAll('.carousel-slide');
+        let currentSlide = 0;
+        
+        function nextSlide() {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+        
+        setInterval(nextSlide, 5000);
+        
+        // Gallery Lightbox
+        const galleryItems = document.querySelectorAll('.gallery-item');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImage = document.querySelector('.lightbox-image');
+        const lightboxClose = document.querySelector('.lightbox-close');
+        
+        galleryItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const imgSrc = item.querySelector('img').getAttribute('src');
+                lightboxImage.setAttribute('src', imgSrc);
+                lightbox.classList.add('active');
+            });
+        });
+        
+        lightboxClose.addEventListener('click', () => {
+            lightbox.classList.remove('active');
+        });
+        
+    </script>
+    
+<script>
+    document.getElementById('contactForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        // Get form values
+        const formData = {
+            from_name: document.getElementById('name').value,
+            from_email: document.getElementById('email').value,
+            subject: document.getElementById('subject').value,
+            message: document.getElementById('message').value,
+            to_email: 'rabesonfalimananajulia@gmail.com'
+        };
+
+        // Send email using EmailJS
+        emailjs.send('service_l6wn1tc', 'template_3hefs0a', formData)
+            .then(function(response) {
+                alert('Message envoyé avec succès!');
+                document.getElementById('contactForm').reset();
+            }, function(error) {
+                alert('Erreur lors de l\'envoi du message. Veuillez réessayer.');
+                console.error('EmailJS error:', error);
+            });
+    });
+</script>
+</body>
+</html>
+
+
+
